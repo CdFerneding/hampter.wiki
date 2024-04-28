@@ -11,7 +11,7 @@ Now the walls can be used just like before, but the are invisible in the Game.
 ***
 The camera was pretty easy as well, since it is basically build in in Game Maker already. We can set "Object following" to hampter and it works fine already. We only need to change the "Horizantal Border" and "Vertical Border" Setting. This setting states how many pixels our hampter needs to be to the viewport (/camera edge) for the camera to start following the player.  
 ![setup camera](https://github.com/CdFerneding/hampter/assets/118690594/62f44672-4eaa-4add-b9e7-753ffd38a307)  
-Since I want hampter in the middle I set it to half the viewport size.  
+Since I want hampter in the middle I set it to half the camera size.  
   
 GIF of my test level:  
 ![Chapter2GIF](https://github.com/CdFerneding/hampter/assets/118690594/a7270161-2641-4e8b-b16f-2a581587077c)  
