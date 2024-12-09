@@ -14,4 +14,4 @@ This is a page for me to remember how to push to github (I struggled a bit becau
 ```git add <file>``` Staging a specific file  
 ```git add .``` Staging all chaned files  
 ```git commit``` Commit using the editor / ```git commit -m "Commit Message here"``` Commit writing the commit message in the console  
-```git push hamtper dev``` Pushing with git (```git push``` if there is only one remote)  
+```git push origin dev``` Pushing with git (```git push``` if there is only one remote)  
